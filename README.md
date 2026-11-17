@@ -16,7 +16,7 @@
   - [Import](#import)
 - [错误码](#错误码)
 - [认证](#认证)
-- [XKS Proxy实现示例](#XKS Proxy实现示例)
+- [XKS-Proxy实现示例](#XKS-Proxy实现示例)
 - [附录 A：签名指南](#附录-a签名指南)
 - [附录 B：RequestMetadata 字段](#附录-brequestmetadata-字段)
 - [附录 C：CDIV 实现指南](#附录-ccdiv-实现指南)
