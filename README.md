@@ -16,6 +16,7 @@
   - [Import](#import)
 - [错误码](#错误码)
 - [认证](#认证)
+- [XKS Proxy实现示例](#XKS Proxy实现示例)
 - [附录 A：签名指南](#附录-a签名指南)
 - [附录 B：RequestMetadata 字段](#附录-brequestmetadata-字段)
 - [附录 C：CDIV 实现指南](#附录-ccdiv-实现指南)
@@ -479,6 +480,9 @@ KMS 与 XKS Proxy 之间通信必须由 HTTPS 保护，并使用 **HMAC-SHA256**
 | `Authorization` | `SDK-HMAC-SHA256 Access={accessKeyId}, SignedHeaders=host;x-sdk-date, Signature={sig}` |
 
 验签失败 → `AuthenticationFailedException`（HTTP 401），但**仍会打印审计日志**（含认证结果字段）。完整签名计算步骤见[附录 A](#附录-a签名指南)。
+
+## XKS Proxy实现示例
+参考：https://github.com/huaweicloud-samples/hw-kms-xksproxy-sample
 
 ## 附录 A：签名指南
 
